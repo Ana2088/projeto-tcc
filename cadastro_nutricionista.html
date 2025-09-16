@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Nutricionista</title>
+  <link rel="stylesheet" href="nutricionista.css">
+</head>
+<body>
+  <div class="container">
+    <img src="image/imagem.jfif" alt="Logo Menu Inteligente" class="logo">
+
+    <h2 style="margin-top:10px; color: var(--accent-dark);">
+      Crie sua conta no <br> <strong>Menu Inteligente</strong>
+    </h2>
+
+    <form onsubmit="cadastrarNutricionista(event)">
+      <div class="input-group">
+        <span class="icon">📧</span>
+        <input id="cadEmail" type="email" placeholder="Seu e-mail" required>
+      </div>
+      <div class="input-group">
+        <span class="icon">🔒</span>
+        <input id="cadSenha" type="password" placeholder="Crie uma senha (mín. 6 caracteres)" required>
+      </div>
+      <button type="submit">Cadastrar</button>
+    </form>
+    
+    <p id="mensagem" style="margin-top: 10px; font-weight: bold;"></p>
+    <a href="login_nutricionista.html" class="forgot" style="margin-top:10px;">Já tem conta? Faça login</a>
+  </div>
+  <script src="nutricionista_scripts.js" defer></script>
+</body>
+</html>

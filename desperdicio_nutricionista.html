@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Inteligente - Desperdício</title>
+  <link rel="stylesheet" href="nutricionista.css">
+</head>
+<body>
+  <div class="menu-button" onclick="toggleMenu()">
+    ☰
+  </div>
+  <div class="container">
+    <img src="image/imagem.jfif" alt="Logo Menu Inteligente" class="logo">
+    <h2>Tela instrutor</h2>
+    <h3>Visão Geral de Desperdício de Alimentos</h3>
+    <div class="legenda">
+      <div class="legenda-item">
+        <span class="icon">🗑️</span>
+        <span>Consumido</span>
+        <div class="grafico-barras">
+          <div class="barra-consumido"></div>
+          <div class="barra-descartado"></div>
+        </div>
+      </div>
+      <div class="legenda-item">
+        <span class="icon">🗑️</span>
+        <span>Descartado</span>
+        <div class="grafico-barras">
+          <div class="barra-consumido"></div>
+          <div class="barra-descartado"></div>
+        </div>
+      </div>
+    </div>
+    <button style="margin-top: 20px;" onclick="window.location.href='painel_nutricionista.html'">Clique aqui para ver a análise detalhada</button>
+  </div>
+
+  <div id="nav-menu" class="menu-overlay" onclick="toggleMenu()">
+    <div class="menu-content" onclick="event.stopPropagation()">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="login_nutricionista.html">Página de Login</a></li>
+        <li><a href="painel_nutricionista.html">Painel</a></li>
+        <li><a href="desperdicio_nutricionista.html">Desperdício</a></li>
+      </ul>
+    </div>
+  </div>
+  <script src="nutricionista_scripts.js" defer></script>
+</body>
+</html>

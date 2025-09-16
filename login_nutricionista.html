@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Inteligente - Login Nutricionista</title>
+  <link rel="stylesheet" href="nutricionista.css">
+</head>
+<body>
+  <div class="container">
+    <img src="image/imagem.jfif" alt="Logo Menu Inteligente" class="logo">
+    
+    <h2 style="margin-top:10px; color: var(--accent-dark);">
+      Seja bem-vindo ao <br> <strong>Menu Inteligente</strong>
+    </h2>
+    
+    <form onsubmit="loginNutricionista(event)">
+      <div class="input-group">
+        <span class="icon">👤</span>
+        <input id="email" type="email" placeholder="Usuario@gmail.com" required>
+      </div>
+      <div class="input-group">
+        <span class="icon">🔒</span>
+        <input id="senha" type="password" placeholder="Senha" required>
+      </div>
+      <a href="redefinir_senha_nutricionista.html" class="forgot">Esqueci minha senha ...</a>
+      <button type="submit">Entrar</button>
+    </form>
+    <a href="cadastro_nutricionista.html" class="forgot" style="margin-top:15px; text-decoration: none;">Não tem conta? Cadastre-se</a>
+  </div>
+  <script src="nutricionista_scripts.js" defer></script>
+</body>
+</html>

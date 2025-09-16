@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Inteligente - Painel</title>
+  <link rel="stylesheet" href="nutricionista.css">
+</head>
+<body>
+  <div class="menu-button" onclick="toggleMenu()">
+    ☰
+  </div>
+  <div class="container">
+    <img src="image/imagem.jfif" alt="Logo Menu Inteligente" class="logo">
+    <h2>Tela instrutor</h2>
+    <h3>Painel da Nutricionista</h3>
+    <div style="text-align: left; margin-top: 20px;">
+      <label for="turmas">Turmas:</label>
+      <select id="turmas" style="width: 100%; padding: 8px; border-radius: 8px; margin-top: 5px;">
+        <option value="turma1">Turma 1</option>
+        <option value="turma2">Turma 2</option>
+        <option value="turma3">Turma 3</option>
+      </select>
+    </div>
+    <div class="painel-opcoes">
+      <a href="#">
+        <span class="icon-status">✅</span>
+        Confirmada a refeição
+        <span class="btn-entrar">Entrar</span>
+      </a>
+      <a href="#">
+        <span class="icon-status" style="color: red;">❌</span>
+        Não confirmou a refeição
+        <span class="btn-entrar">Entrar</span>
+      </a>
+      <a href="#">
+        <span class="icon-status" style="color: #ff9900;">⚠️</span>
+        Alunos com restrições alimentares
+        <span class="btn-entrar">Entrar</span>
+      </a>
+      <a href="#">
+        <span class="icon-status" style="color: #4CAF50;">🥦</span>
+        Alunos vegetarianos
+        <span class="btn-entrar">Entrar</span>
+      </a>
+    </div>
+  </div>
+
+  <div id="nav-menu" class="menu-overlay" onclick="toggleMenu()">
+    <div class="menu-content" onclick="event.stopPropagation()">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="login_nutricionista.html">Página de Login</a></li>
+        <li><a href="painel_nutricionista.html">Painel</a></li>
+        <li><a href="desperdicio_nutricionista.html">Desperdício</a></li>
+      </ul>
+    </div>
+  </div>
+  <script src="nutricionista_scripts.js" defer></script>
+</body>
+</html>

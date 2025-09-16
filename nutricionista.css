@@ -1,0 +1,336 @@
+/* ==== Tema Ciano Claro Premium ==== */ 
+:root {
+    --bg: #eef8f8;
+    --bg2: #dbefff;
+    --card: #ffffff;
+    --text: #1d2b33;
+    --accent: #3aa7b4;
+    --accent-dark: #2f8c99;
+    --border: #cbd8de;
+    --ring: #a8d7e1;
+    --shadow: 0 10px 20px rgba(27,47,33,0.08), 0 6px 6px rgba(27,47,33,0.06);
+    font-family: "Poppins", system-ui, Arial, sans-serif;
+  }
+  
+  /* Tela cheia */
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  /* Fundo ciano claro premium full-screen */
+  body {
+    background: 
+      radial-gradient(circle at 15% 20%, rgba(255,255,255,0.2), transparent 50%), 
+      radial-gradient(circle at 85% 80%, rgba(255,255,255,0.15), transparent 50%),
+      linear-gradient(135deg, #eef8f8, #d0f0f0, #b2e8e8, #a0e2e2);
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text);
+    font-family: "Poppins", system-ui, Arial, sans-serif;
+  }
+  
+  /* Container centralizado com sombra elegante */
+  .container {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(27,47,33,0.12), 0 10px 10px rgba(27,47,33,0.06);
+    text-align: center;
+    width: min(550px, 90%);
+    max-height: 95%;
+    overflow-y: auto;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  /* Logo e título */
+  .logo {
+    max-width: 220px;
+    margin-bottom: 16px;
+  }
+  
+  h2 {
+    color: var(--accent-dark);
+    margin-bottom: 22px;
+  }
+  
+  /* Inputs e grupos com ícone */
+  .input-group {
+    display: flex;
+    align-items: center;
+    background: #f0fcfc;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    transition: box-shadow .2s ease;
+  }
+  .input-group:focus-within {
+    box-shadow: 0 0 0 4px var(--ring);
+  }
+  .input-group .icon {
+    font-size: 18px;
+  }
+  .input-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 15px;
+    margin-left: 10px;
+  }
+  
+  /* Botões elegantes */
+  button {
+    background: linear-gradient(#f0fcfc, #d9f5f5);
+    border: 1px solid var(--accent);
+    color: var(--accent-dark);
+    padding: 12px;
+    border-radius: 14px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+    transition: transform .06s ease, border-color .2s ease, background .2s ease;
+    box-shadow: 0 10px 20px rgba(27,47,33,0.1), 0 6px 6px rgba(27,47,33,0.05);
+  }
+  button:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-dark);
+    background: linear-gradient(#e0f7f7, #c8f0f0);
+  }
+  
+  /* Links */
+  .forgot {
+    font-size: 13px;
+    display: block;
+    margin-bottom: 12px;
+    color: var(--accent-dark);
+    text-decoration: none;
+  }
+  .forgot:hover {
+    text-decoration: underline;
+  }
+  
+  /* Cardápio / refeição */
+  .cardapio {
+    width: 100%;
+    margin-top: 12px;
+    border-radius: 12px;
+  }
+  
+  .refeicao-opcoes {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 22px 0;
+    gap: 12px;
+  }
+  .refeicao-opcoes div {
+    background: #f0fcfc;
+    padding: 12px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 90px;
+    box-shadow: 0 8px 16px rgba(27,47,33,0.06), 0 4px 4px rgba(27,47,33,0.04);
+  }
+  
+  /* Animação de fade-in */
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  
+  /* ==== Ajustes para Telas Menores (Mobile) ==== */
+  @media (max-width: 600px) {
+    .container {
+      padding: 20px;
+      border-radius: 14px;
+    }
+    h2 {
+      font-size: 1.5em;
+      margin-bottom: 16px;
+    }
+    .input-group {
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .input-group .icon {
+      font-size: 16px;
+    }
+    .input-group input {
+      font-size: 14px;
+      margin-left: 8px;
+    }
+    button {
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    .forgot {
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+  }
+  
+  /* ==== Menu de Navegação ==== */
+  .menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+  }
+  
+  .menu-overlay.show {
+    visibility: visible;
+    opacity: 1;
+  }
+  
+  .menu-content {
+    width: 250px;
+    height: 100%;
+    background: linear-gradient(135deg, #eef8f8, #dbefff);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    padding: 20px;
+  }
+  
+  .menu-overlay.show .menu-content {
+    transform: translateX(0);
+  }
+  
+  .menu-content h3 {
+    color: var(--accent-dark);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .menu-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .menu-content ul li {
+    margin-bottom: 10px;
+  }
+  
+  .menu-content ul li a {
+    display: block;
+    padding: 12px 15px;
+    background-color: #f0fcfc;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+  }
+  
+  .menu-content ul li a:hover {
+    background-color: #e6f7f7;
+    transform: translateX(5px);
+  }
+  /* ==== Estilos Específicos para o Painel e Gráfico ==== */
+  .painel-opcoes {
+    margin-top: 20px;
+  }
+  .painel-opcoes a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #f0fcfc;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+  }
+  .painel-opcoes a:hover {
+    background-color: #e6f7f7;
+    transform: translateX(5px);
+  }
+  .painel-opcoes .icon-status {
+    font-size: 20px;
+    margin-right: 15px;
+  }
+  .painel-opcoes .btn-entrar {
+    margin-left: auto;
+    background: #e6f7f7;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-dark);
+    text-decoration: none;
+  }
+  .grafico-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+  }
+  .grafico-barras {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+  }
+  .barra-consumido {
+    background-color: #6aab90;
+    width: 75%;
+    height: 100%;
+    border-right: 2px solid #fff;
+  }
+  .barra-descartado {
+    background-color: #e57373;
+    width: 25%;
+    height: 100%;
+  }
+  .legenda {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 15px;
+  }
+  .legenda-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-weight: 500;
+    color: var(--accent-dark);
+  }
+  .legenda-item .icon {
+    font-size: 50px;
+    margin-bottom: 5px;
+  }
+  
+  /* Estilo para o ícone de menu no topo */
+  .menu-button {
+    position: fixed;
+    top: 30px; /* Alinhado com a parte superior do container */
+    left: 30px; /* Alinhado com a borda esquerda do container */
+    font-size: 30px;
+    cursor: pointer;
+    color: var(--text);
+    z-index: 1001;
+  }
